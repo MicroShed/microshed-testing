@@ -87,7 +87,7 @@ jobs:
         with:
           cache-overwrite-existing: true
           cache-read-only: ${{ github.ref != 'refs/heads/main' }} #Read only for pulls, read/write for pushes
-      - uses: testspace-com/setup-testspace@5fc620521eddeba83c1c0dd58f5a524adf474c93 # v1.0.8
+      - uses: testspace-com/setup-testspace@d83ac87e1507d22b8bc0eac128ca4059df9ef0ae # v1.0.9
         if: ${{ github.event_name == 'push' }}
         with:
           domain: ${{github.repository_owner}}
